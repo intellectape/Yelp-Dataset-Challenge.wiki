@@ -11,7 +11,7 @@ This project is based on solving Business Intelligence problem for the Capstone 
 
 ## Work Division:
 ### Task 1 - Data Cleaning
-* **Aditya** - yelp_academic_dataset_business ❓ 👍 
+* **Aditya** - yelp_academic_dataset_business ❓ ✔️ 
 * **Karan** - yelp_academic_dataset_review ❓
 * **Shubham** - yelp_academic_dataset_user ❓ 
 
