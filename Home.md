@@ -5,18 +5,18 @@ We are a team of three Computer Science graduates at NC State University, trying
 This project is based on solving Business Intelligence problem for the Capstone project towards grading in the subject.
 
 ## TEAM:
-* Aditya Bhardwaj
-* Karan Chaudhri
-* Shubham Goyal
+* **Aditya Bhardwaj**
+* **Karan Chaudhri**
+* **Shubham Goyal**
 
 ## Work Division:
 ### Task 1 - Data Cleaning
-* **Aditya** - yelp_academic_dataset_business
-* **Karan** - yelp_academic_dataset_review
-* **Shubham** - yelp_academic_dataset_user
+* **Aditya** - yelp_academic_dataset_business ❓ 👍 
+* **Karan** - yelp_academic_dataset_review ❓
+* **Shubham** - yelp_academic_dataset_user ❓ 
 
 ### Task 2 - Extract Food Items from Dataset
-* **Aditya** -
-* **Karan** -
-* **Shubham** -
+* **Aditya** - ❓ 
+* **Karan** - ❓ 
+* **Shubham** - ❓ 
 
